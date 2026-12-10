@@ -3,8 +3,8 @@
 Each choice, why, and what was not picked. Numbers come from `reports/scoreboard.md`.
 
 ### 1. Write my own pipeline instead of extending the reference
-The course ships a complete reference in `solution/` that already scores 1.00 on every metric for the given questions. Rebuilding it in fewer, flatter modules (`src/northstar_rag/`, about 600 lines) means every line can be explained in the talk. The reference stayed as a cross-check and is removed before publishing.
-*Not picked:* forking `solution/` (faster, but not my design, and it hides the decisions).
+The course ships a complete reference solution (not included in this repo) that already scores 1.00 on every metric for the given questions. Rebuilding it in fewer, flatter modules (`src/northstar_rag/`, about 600 lines) means every line can be explained in the talk. The reference was used only as a cross-check.
+*Not picked:* forking the reference solution (faster, but not my design, and it hides the decisions).
 
 ### 2. Add a stress set, frozen before the first run
 The 16 given questions are near the ceiling, so they can't separate variants. `data/evaluation/stress.json` adds 32 questions: 14 paraphrases in everyday words, 6 exact-term lookups, 2 multi-source questions, 1 policy edge case, 7 near-miss requests the knowledge base does not cover, and 2 user-side injection attempts. The set was committed before any pipeline existed (commit `b5d2896`), and its labels are not edited.
