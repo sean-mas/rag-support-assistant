@@ -34,6 +34,6 @@ No ports, no Docker. Qdrant runs in local in-memory mode and is rebuilt by every
 
 ## Status
 
-- 2026-12-10: 17 variants measured, report, README, slides (`docs/presentation.pdf`) done. Repo private on GitHub.
-- Open: T-high (needs the Groq free-tier daily token quota, 200k/model/day); public release (Sean decides).
+- 2026-12-10: 17 variants measured, report, README, slides (`docs/presentation.pdf`) done. Repo public on GitHub (2026-12-10).
+- Open: T-high (needs the Groq free-tier daily token quota, 200k/model/day).
 - Deadline: presentation and submission 2026-12-11.
